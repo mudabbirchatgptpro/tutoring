@@ -1,0 +1,24 @@
+# Qurios
+
+> Teacher-led tutoring with AI for grades 3 to 8. A child and a teacher build games, apps and projects together with AI, and the child learns the math, reading and writing it takes to make them work.
+
+How it works: Qurios first meets the parent to understand what the child needs, then meets the child. After that, teacher and child build with AI every session. The child picks something they care about, builds it side by side with the tutor, then plays it, tests it and makes it better.
+
+What families get: sessions shaped around the child's needs and interests, progress reports that show what the child learned and what comes next, and practice building with AI.
+
+Who runs it: a team of Harvard-graduate educators.
+
+## Main page
+
+- [Qurios home page](https://qurios.io/): How the tutoring works, what a session looks like, what a child gains, and the research behind the approach.
+
+## Get started
+
+- [Book a free first meeting](https://docs.google.com/forms/d/e/1FAIpQLSfi9NXaEl0xcJkUJMf3XsGBVOvfTf7HJId_p4HGYDXN9smL1A/viewform): A short form for parents, about 1 to 2 minutes. Qurios then reaches out to find a time.
+
+## Research cited on the site
+
+These are outside studies, not studies of Qurios.
+
+- [LAK 2024 study](https://arxiv.org/abs/2312.11274): Carnegie Mellon work in which students learned more when human tutors worked alongside AI software.
+- [Tutor CoPilot](https://arxiv.org/abs/2410.03017): A Stanford trial with over 1,000 students in which AI support helped human tutors raise student mastery.
