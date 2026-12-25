@@ -6,13 +6,13 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="color-scheme" content="light">
 <title>Qurios: Teacher-led tutoring with AI, Grades 3 to 8</title>
-<meta name="description" content="Teacher-led tutoring with AI for grades 3 to 8. Kids and the tutor build games and apps with AI, and learn along the way.">
+<meta name="description" content="Math, reading and writing tutoring for grades 3 to 8. A teacher plans each session around your child, with help from AI. The first meeting is free.">
 <link rel="canonical" href="https://qurios.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Qurios">
 <meta property="og:url" content="https://qurios.io/">
 <meta property="og:title" content="Qurios: Teacher-led tutoring with AI, Grades 3 to 8">
-<meta property="og:description" content="Kids build, play and learn alongside the tutor.">
+<meta property="og:description" content="Math, reading and writing tutoring for grades 3 to 8. A teacher plans each session around your child, with help from AI. The first meeting is free.">
 <meta property="og:image" content="https://qurios.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -159,6 +159,27 @@ header .in{padding-block:10px}
 .qa p{color:var(--soft);margin-top:6px;max-width:56ch}
 .outside{margin-top:18px;color:var(--soft)}
 .cta.mint p{color:var(--ink)}
+
+.learn{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;counter-reset:s}
+.learn .v{border-radius:20px;overflow:hidden;margin-bottom:16px}
+.learn .v svg{width:100%;height:auto;display:block}
+.learn p{color:var(--soft);margin-top:6px}
+.game .pass{background:#f2fbf6;border-radius:12px;padding:12px 16px;margin:0 0 10px}
+.game .pass:empty{display:none}
+.game .say{font-size:1.3rem;line-height:1.25;margin:4px 0 14px}
+.game .opts{grid-template-columns:minmax(0,1fr);gap:8px}
+.game .opts button{font:600 1.05rem/1.3 Figtree,system-ui,sans-serif;text-align:left;padding:11px 18px;min-height:50px}
+.game .res{min-height:3em;margin:12px 0}
+.num.done{color:var(--sun)}
+.rep{margin:0;padding:0;list-style:none}
+.rep li{padding:14px 0;border-bottom:1px solid var(--line)}
+.rep li:last-child{border:0;padding-bottom:0}
+.rep b{display:block;font-weight:600}
+.rep span{color:var(--soft);display:block}
+.rep i{font-style:normal;display:inline-block;margin-top:6px;border-radius:8px;padding:2px 10px;font-size:.95rem;font-weight:500;background:var(--mint)}
+.rep .k2 i{background:#ffe9a8}.rep .k3 i{background:#fbd5e2}
+@media(max-width:1000px){.learn{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.learn{grid-template-columns:minmax(0,1fr);gap:28px}}
 @media(max-width:820px){
  .hero .in,.play .in,.roles,.qa{grid-template-columns:minmax(0,1fr)}
  .hero .in{gap:0}.hero .txt{padding-block:30px 22px}
@@ -217,24 +238,30 @@ header .in{padding-block:10px}
 <symbol id="rd" viewBox="-4 0 100 130"><path d="M20 130C22 90 18 60 12 34M44 130c0-50 2-80 6-112M66 130c2-34 8-56 16-72" stroke="#2c7a4b" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M12 40l-3-24M50 24l2-22M82 60l5-18" stroke="#8a5a34" stroke-width="10" stroke-linecap="round"/><path d="M32 130C30 100 28 88 18 76M56 130c2-30 4-44 14-60" stroke="#5fb35a" stroke-width="6" fill="none" stroke-linecap="round"/></symbol></svg>
 <header><div class="in">
 <a class="brand" href="#">Quri<span>os</span></a>
-<a class="hide" href="#session">What they learn</a><a class="hide" href="#teacher">Who teaches</a><a class="hide" href="#questions">Questions</a>
+<a class="hide" href="#learn">How they learn</a><a class="hide" href="#teacher">Who teaches</a><a class="hide" href="#questions">Questions</a>
 <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfi9NXaEl0xcJkUJMf3XsGBVOvfTf7HJId_p4HGYDXN9smL1A/viewform" target="_blank" rel="noopener" onclick="bookClick('top_bar')">Book a free meeting</a>
 </div></header>
 <main>
 <section class="hero"><div class="in">
 <div class="txt">
-<h1>Teacher-led tutoring where kids build games with AI</h1>
-<p class="lead">For grades 3 to 8. Your child and a teacher build a game together, and your child learns the math, reading and writing it takes to make it work.</p>
+<h1>Teacher-led tutoring with AI, shaped around your child</h1>
+<p class="lead">Math, reading and writing for grades 3 to 8. A teacher works out what your child needs, then teaches it through things your child loves.</p>
 <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfi9NXaEl0xcJkUJMf3XsGBVOvfTf7HJId_p4HGYDXN9smL1A/viewform" target="_blank" rel="noopener" onclick="bookClick('hero')">Book a free first meeting</a>
 <p class="note">Opens a short Google form, 1 to 2 minutes. We reply within 24 hours.</p>
 </div>
-<svg class="pic" viewBox="0 0 560 440" role="img" aria-label="Drawing of a teacher and a child, seen from behind, building a frog game on a screen">
-<defs><linearGradient id="hw" x2="0" y2="1"><stop stop-color="#2a9a88"/><stop offset="1" stop-color="#0d4a42"/></linearGradient><clipPath id="sc"><rect x="62" y="22" width="436" height="258" rx="10"/></clipPath></defs>
-<rect x="48" y="8" width="464" height="286" rx="22" fill="#12332d"/>
-<g clip-path="url(#sc)"><path fill="#eaf8ee" d="M62 22h436v258H62z"/><path d="M62 150c80-50 170-20 230-4s140-34 206-8v60H62z" fill="#a9d9bd"/><path d="M62 176h436v104H62z" fill="url(#hw)"/>
-<path d="M112 160C150 60 205 60 236 104" fill="none" stroke="#0d4a42" stroke-width="4" stroke-dasharray="2 11" stroke-linecap="round"/>
-<svg x="72" y="160" width="80" height="27" viewBox="0 0 120 40"><use href="#pd"/></svg><svg x="392" y="160" width="80" height="27" viewBox="0 0 120 40"><use href="#pd"/></svg><svg x="407" y="132" width="50" height="34" viewBox="0 0 80 50"><use href="#lt"/></svg>
-<svg x="216" y="62" width="96" height="76" viewBox="0 0 124 96"><g transform="rotate(-8 62 48)"><use href="#fg"/></g></svg></g>
+<svg class="pic" viewBox="0 0 560 440" role="img" aria-label="Drawing of a teacher and a child, seen from behind, looking at a screen with math, reading and writing work">
+<defs><linearGradient id="hw" x2="0" y2="1"><stop stop-color="#2a9a88"/><stop offset="1" stop-color="#0d4a42"/></linearGradient><clipPath id="sc"><rect x="42" y="22" width="476" height="258" rx="10"/></clipPath></defs>
+<rect x="28" y="8" width="504" height="286" rx="22" fill="#12332d"/>
+<g clip-path="url(#sc)"><path fill="#f2fbf6" d="M42 22h476v258H42z"/><path d="M42 206h476v80H42z" fill="url(#hw)"/>
+<g font-family="Gabarito,sans-serif" font-weight="700" fill="#12332d" text-anchor="middle">
+<rect x="56" y="36" width="142" height="116" rx="12" fill="#ffd257"/><text x="127" y="64" font-size="22">Math</text><text x="127" y="104" font-size="32">24 ÷ 6</text>
+<g fill="#12332d"><circle cx="82" cy="128" r="5"/><circle cx="94" cy="128" r="5"/><circle cx="106" cy="128" r="5"/><circle cx="82" cy="140" r="5"/><circle cx="94" cy="140" r="5"/><circle cx="106" cy="140" r="5"/><g opacity=".35"><circle cx="124" cy="128" r="5"/><circle cx="136" cy="128" r="5"/><circle cx="148" cy="128" r="5"/><circle cx="124" cy="140" r="5"/><circle cx="136" cy="140" r="5"/><circle cx="148" cy="140" r="5"/></g></g>
+<rect x="209" y="36" width="142" height="116" rx="12" fill="#f7a8c4"/><text x="280" y="64" font-size="22">Reading</text>
+<path d="M280 86c-14-8-32-9-48-5v54c16-4 34-3 48 5 14-8 32-9 48-5V81c-16-4-34-3-48 5z" fill="#fff"/><path d="M280 86v54" stroke="#e8bccb" stroke-width="3"/><path d="M241 96c10-2 20-1 30 2M241 108c10-2 20-1 30 2M241 120c8-1 14-1 20 1" stroke="#8aa39c" stroke-width="3.500" stroke-linecap="round" fill="none"/><svg x="286" y="92" width="38" height="30" viewBox="0 0 124 96"><use href="#fg"/></svg>
+<rect x="362" y="36" width="142" height="116" rx="12" fill="#bfe8da"/><text x="433" y="64" font-size="22">Writing</text>
+<rect x="384" y="76" width="98" height="66" rx="5" fill="#fff"/><path d="M394 92h76M394 106h70M394 120h40" stroke="#8aa39c" stroke-width="4" stroke-linecap="round"/><path d="M441 128l31-31 9 9-31 31-12 3z" fill="#f0694a"/><path d="M441 128l9 9-12 3z" fill="#ffd9b8"/>
+</g>
+<svg x="243" y="205" width="78" height="26" viewBox="0 0 120 40"><use href="#pd"/></svg><svg x="246" y="158" width="72" height="56" viewBox="0 0 124 96"><use href="#fg"/></svg></g>
 <path d="M-2000 408h4560v33H-2000z" fill="#0d4a42"/>
 <path d="M250 294h60v20h-60z" fill="#0b2a25"/>
 <!-- teacher, from behind, looking at the screen -->
@@ -248,48 +275,45 @@ header .in{padding-block:10px}
 </svg>
 </div></section>
 
-<section class="play" id="play"><div class="play-top"><div class="in">
-<div><h2>The math is how you win</h2>
-<p class="intro">To get the frog across this pond, a child has to work out 24 ÷ 6. When they change the game, the math changes with it.</p></div>
-<div class="game" role="group" aria-label="Mini game example">
-<p class="who">Optional: try it. A child might say:</p>
-<p class="say" id="say">“Make a frog cross the pond!”</p>
-<p class="sum" id="sum">The flower is 24 steps away. Each hop is 6 steps. How many hops?</p>
-<div class="opts" id="opts"><button type="button">3</button><button type="button">4</button><button type="button">5</button></div>
-<p class="res" id="res" aria-live="polite">Pick a number and watch the frog.</p>
-<button type="button" id="next">Change the game</button>
+<section class="band" id="learn"><div class="in">
+<h2>How your child learns with us</h2>
+<p class="intro">Every child starts somewhere different, so the teacher plans each session around yours.</p>
+<ol class="learn">
+<li><div class="v"><svg viewBox="0 0 270 170" aria-hidden="true"><path fill="#bfe8da" d="M0 0h270v170H0z"/><g font-family="Figtree,sans-serif" font-weight="600" font-size="16" fill="#12332d"><text x="28" y="40">Multiplying</text><text x="28" y="86">Finding the main idea</text><text x="28" y="132">Fractions</text></g><g fill="#fff"><rect x="28" y="48" width="214" height="12" rx="6"/><rect x="28" y="94" width="214" height="12" rx="6"/><rect x="28" y="140" width="214" height="12" rx="6"/></g><rect x="28" y="48" width="180" height="12" rx="6" fill="#187a6c"/><rect x="28" y="94" width="132" height="12" rx="6" fill="#187a6c"/><rect x="28" y="140" width="52" height="12" rx="6" fill="#f0694a"/></svg></div><h3>We find the right starting point</h3><p>The teacher looks at what your child can do, where they get stuck and what they love.</p></li>
+<li><div class="v"><svg viewBox="0 0 270 170" aria-hidden="true"><path fill="#ffd257" d="M0 0h270v170H0z"/><path d="M28 96V26h142v70" fill="#ffe59b" stroke="#fff" stroke-width="7" stroke-linejoin="round"/><path d="M52 30v62M76 30v62M100 30v62M124 30v62M148 30v62M32 48h134M32 70h134" stroke="#fff" stroke-width="2" opacity=".8"/><g transform="translate(58 78)"><circle r="17" fill="#fff" stroke="#12332d" stroke-width="3"/><path d="M0-8l8 6-3 9h-10l-3-9z" fill="#12332d"/><path d="M0-8v-8M8-2l8-3M5 7l5 7M-5 7l-5 7M-8-2l-8-3" stroke="#12332d" stroke-width="2.500"/></g><g transform="translate(99 56)"><circle r="17" fill="#fff" stroke="#12332d" stroke-width="3"/><path d="M0-8l8 6-3 9h-10l-3-9z" fill="#12332d"/><path d="M0-8v-8M8-2l8-3M5 7l5 7M-5 7l-5 7M-8-2l-8-3" stroke="#12332d" stroke-width="2.500"/></g><g transform="translate(140 78)"><circle r="17" fill="#fff" stroke="#12332d" stroke-width="3"/><path d="M0-8l8 6-3 9h-10l-3-9z" fill="#12332d"/><path d="M0-8v-8M8-2l8-3M5 7l5 7M-5 7l-5 7M-8-2l-8-3" stroke="#12332d" stroke-width="2.500"/></g><g transform="translate(214 80)"><circle r="17" fill="#fff" stroke="#12332d" stroke-width="3"/><path d="M0-8l8 6-3 9h-10l-3-9z" fill="#12332d"/><path d="M0-8v-8M8-2l8-3M5 7l5 7M-5 7l-5 7M-8-2l-8-3" stroke="#12332d" stroke-width="2.500"/></g><text x="135" y="144" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="700" font-size="25" fill="#12332d">3 goals in 4 shots = ¾</text></svg></div><h3>We teach it through what they love</h3><p>Math, reading and writing lessons use the things your child already cares about.</p></li>
+<li><div class="v"><svg viewBox="0 0 270 170" aria-hidden="true"><path fill="#f7a8c4" d="M0 0h270v170H0z"/><g font-family="Gabarito,sans-serif" font-weight="700" fill="#12332d"><g transform="rotate(-7 80 90)"><rect x="28" y="40" width="92" height="104" rx="12" fill="#fff"/><text x="74" y="86" text-anchor="middle" font-size="25">½ of 8</text><path d="M60 114l10 10 20-22" fill="none" stroke="#187a6c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="rotate(5 190 86)"><rect x="140" y="28" width="104" height="118" rx="12" fill="#fff"/><text x="192" y="78" text-anchor="middle" font-size="28">¾ of 8</text><rect x="162" y="98" width="60" height="28" rx="6" fill="none" stroke="#f0694a" stroke-width="4" stroke-dasharray="5 6"/></g></g></svg></div><h3>They practice what's still hard</h3><p>Practice is made for your child's own gaps, so the time goes where it helps.</p></li>
+<li><div class="v"><svg viewBox="0 0 270 170" aria-hidden="true"><path fill="#0d4a42" d="M0 0h270v170H0z"/><rect x="24" y="24" width="134" height="92" rx="10" fill="#f2fbf6"/><path d="M24 84h134v22a10 10 0 0 1-10 10H34a10 10 0 0 1-10-10z" fill="#2a9a88"/><svg x="58" y="42" width="64" height="50" viewBox="0 0 124 96"><use href="#fg"/></svg><path d="M12 122h158l-10 14H22z" fill="#7fd3c3"/><g transform="rotate(6 212 92)"><rect x="176" y="34" width="72" height="106" rx="6" fill="#fff"/><text x="212" y="60" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="700" font-size="17" fill="#12332d">My story</text><path d="M188 76h48M188 90h48M188 104h40M188 118h26" stroke="#8aa39c" stroke-width="4" stroke-linecap="round"/></g></svg></div><h3>They put it to use</h3><p>Your child makes something real with the skill: a story, a game, an app or a project.</p></li>
+</ol>
+</div></section>
+
+<section class="play mint" id="play"><div class="play-top"><div class="in">
+<div><h2>One interest can teach three subjects</h2>
+<p class="intro">Say your child loves frogs. The teacher can use them to teach division, careful reading and writing with detail. Answer one question from each subject to get Fern across the pond.</p></div>
+<div class="game" role="group" aria-label="Sample questions in math, reading and writing">
+<p class="who" id="who">Question 1 of 3: Math</p>
+<p class="pass" id="pass"></p>
+<p class="say" id="say">Fern the frog eats 6 flies a day. How many days will 24 flies last?</p>
+<div class="opts" id="opts"></div>
+<p class="res" id="res" aria-live="polite"></p>
+<button type="button" id="next">Next question</button>
 </div>
 </div></div>
 <div class="pond" id="pond" aria-hidden="true">
 <svg class="land" viewBox="0 0 1200 340" preserveAspectRatio="none"><path d="M0 190C160 90 330 100 520 170S900 80 1200 150v190H0z" fill="#b5dfc9"/><path d="M0 215c220-70 420-20 640-10s380-60 560-20v155H0z" fill="#7fc29a"/><defs><linearGradient id="w" x2="0" y2="1"><stop stop-color="#2a9a88"/><stop offset="1" stop-color="#0d4a42"/></linearGradient></defs><path d="M0 218c300-12 800-12 1200 0v122H0z" fill="url(#w)"/><path d="M80 246h170M520 238h240M930 250h190M300 262h90" stroke="#7fd3c3" stroke-width="3" opacity=".5"/></svg>
 <svg class="reed" style="left:-6px" viewBox="0 0 90 130"><use href="#rd"/></svg><svg class="reed" style="right:-10px" viewBox="0 0 90 130"><use href="#rd"/></svg>
 <div id="marks"></div>
-<div class="at" id="frog" style="left:10%"><svg viewBox="0 0 124 96"><use href="#fg"/></svg></div>
+<div class="at" id="frog" style="left:12%"><svg viewBox="0 0 124 96"><use href="#fg"/></svg></div>
 </div>
 
 </section>
 
-<section class="band" id="session"><div class="in">
-<h2>Making a game takes math, reading and writing</h2>
-<p class="intro">Your child picks the idea. It can be a game, an app, a story, a puzzle or a project.</p>
-<div class="trio">
-<article><div class="screen" style="background:#0d4a42"><svg viewBox="0 0 360 220" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path fill="#0d4a42" d="M0 0h360v220H0z"/><g fill="#ffd257" stroke="#d99a12" stroke-width="4"><circle cx="82" cy="70" r="22"/><circle cx="138" cy="70" r="22"/><circle cx="194" cy="70" r="22"/></g><text x="228" y="80" fill="#fff" font-family="Gabarito,sans-serif" font-weight="700" font-size="28">× 40</text><text x="180" y="172" text-anchor="middle" fill="#ffd257" font-family="Gabarito,sans-serif" font-weight="700" font-size="68">120</text></svg></div>
-<h3>The score is math</h3><p>Three coins at 40 points each. Your child works out what the score should say, and why.</p></article>
-<article><div class="screen" style="background:#ffd257"><svg viewBox="0 0 360 220" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path fill="#ffd257" d="M0 0h360v220H0z"/><rect x="38" y="34" width="284" height="104" rx="18" fill="#fff"/><path d="M96 136l-10 30 42-30z" fill="#fff"/><g fill="#12332d" font-family="Gabarito,sans-serif" font-weight="700" font-size="21"><text x="60" y="78">The bridge is out.</text><text x="60" y="110">Find another way across.</text></g><svg x="30" y="158" width="78" height="60" viewBox="0 0 124 96"><use href="#fg"/></svg></svg></div>
-<h3>The words on the screen are reading</h3><p>Players only know what to do if the instructions are clear, so your child reads them closely and fixes them.</p></article>
-<article><div class="screen" style="background:#f7a8c4"><svg viewBox="0 0 360 220" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path fill="#f7a8c4" d="M0 0h360v220H0z"/><path d="M180 48C140 28 90 30 52 42v132c40-10 88-10 128 10 40-20 88-20 128-10V42c-38-12-88-14-128 6z" fill="#fff"/><path d="M180 48v136" stroke="#e8bccb" stroke-width="4"/><g stroke="#47625b" stroke-width="5" stroke-linecap="round" opacity=".45" fill="none"><path d="M76 72c26-6 54-5 80 3M76 96c26-6 54-5 80 3M76 120c26-6 40-6 56-3"/></g><svg x="204" y="66" width="84" height="66" viewBox="0 0 124 96"><use href="#fg"/></svg><path d="M204 146c28-8 54-9 80-4" stroke="#5fb35a" stroke-width="8" stroke-linecap="round" fill="none"/></svg></div>
-<h3>The story is writing</h3><p>Who is the hero, and what do they want? Your child writes the story that ties it all together.</p></article>
-</div>
-
-</div></section>
-
 <section class="band deep roleband" id="teacher"><div class="in">
-<h2>A teacher leads every session</h2>
-<p class="intro">AI is a tool on the table. A person does the teaching.</p>
+<h2>A teacher leads, and AI helps</h2>
+<p class="intro">The teacher makes the decisions. AI gives the teacher and your child better tools.</p>
 <div class="roles">
-<div><h3>Your child</h3><p>Picks the idea, plays it, tests it and makes it better.</p></div>
-<div><h3>The teacher</h3><p>Shapes each session around your child's needs and interests, and works side by side with them.</p></div>
-<div><h3>The AI</h3><p>Helps the two of them turn the idea into something they can play.</p></div>
+<div><h3>Your child does the thinking</h3><p>They solve, read, write, build things and fix what doesn't work.</p></div>
+<div><h3>The teacher leads</h3><p>They get to know your child, decide what to work on, and teach side by side with them.</p></div>
+<div><h3>AI supports</h3><p>It helps make practice that fits, and helps turn your child's ideas into something real.</p></div>
 </div>
 <p class="team2">Qurios is run by a team of Harvard-graduate educators.</p>
 </div></section>
@@ -297,15 +321,17 @@ header .in{padding-block:10px}
 <section class="band"><div class="in gains">
 <div>
 <h2>You see what your child learned</h2>
-<p class="intro">Progress reports show what your child learned and what comes next, so you don't have to guess.</p>
-<div class="gain"><h3>They also learn to build with AI</h3><p>Your child practices asking clearly, checking the result and fixing what's wrong.</p></div>
+<p class="intro">Progress reports show what your child can do now and what comes next.</p>
+<div class="gain"><h3>They learn to use AI well, too</h3><p>Your child practices asking clearly, checking the answer and fixing what's wrong. They will need those skills in the years ahead.</p></div>
 </div>
 <div class="report"><div class="sheet">
 <header><h3>Progress report</h3><small>Example</small></header>
-<dl><dt>What we built</dt><dd>A pond game where a frog hops to a flower</dd>
-<dt>What they learned</dt><dd>Dividing 24 by 6, and checking the answer by counting hops</dd>
-<dt>What they fixed</dt><dd>The instructions, so a new player knows what to do</dd>
-<dt>What comes next</dt><dd>Hops of 7.5 steps, to practice decimals</dd></dl>
+<ul class="rep">
+<li><b>Math</b><span>Dividing by one-digit numbers</span><i>Does it alone</i></li>
+<li class="k2"><b>Reading</b><span>Finding clues in a passage</span><i>With a little help</i></li>
+<li class="k3"><b>Writing</b><span>Adding detail to a story</span><i>Working on it next</i></li>
+<li><b>Made this week</b><span>A frog quiz, with questions they wrote themselves</span></li>
+</ul>
 </div></div>
 </div></section>
 
@@ -314,17 +340,19 @@ header .in{padding-block:10px}
 <ol class="steps">
 <li><div class="p"><svg viewBox="0 0 120 40"><use href="#pd"/></svg><b>1</b><svg class="arc" viewBox="0 0 200 70" preserveAspectRatio="none"><path d="M6 66C50 4 150 4 194 66" fill="none" stroke="#7fd3c3" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></div><div><h3>We meet you</h3><p>A free first meeting. We listen to understand what your child needs.</p></div></li>
 <li><div class="p"><svg viewBox="0 0 120 40"><use href="#pd"/></svg><b>2</b><svg class="arc" viewBox="0 0 200 70" preserveAspectRatio="none"><path d="M6 66C50 4 150 4 194 66" fill="none" stroke="#7fd3c3" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></div><div><h3>We meet your child</h3><p>We get to know your child and what they love.</p></div></li>
-<li><div class="p"><svg viewBox="0 0 120 40"><use href="#pd"/></svg><svg class="fr" viewBox="0 0 124 96"><use href="#fg"/></svg></div><div><h3>We build together</h3><p>Teacher and child build with AI every session, and learn along the way.</p></div></li>
+<li><div class="p"><svg viewBox="0 0 120 40"><use href="#pd"/></svg><svg class="fr" viewBox="0 0 124 96"><use href="#fg"/></svg></div><div><h3>Your child starts learning</h3><p>Regular sessions begin, planned around what your child needs and loves.</p></div></li>
 </ol>
 </div></section>
 
 <section class="band" id="questions"><div class="in">
 <h2>Questions parents ask</h2>
 <div class="qa">
-<div><h3>What happens after I send the form?</h3><p>We reply within 24 hours to find a time. The first meeting is free.</p></div>
+<div><h3>Is this a coding or game-making class?</h3><p>No. It is tutoring in math, reading and writing. Making a game, a story or an app is one way your child uses what they learn.</p></div>
+<div><h3>Does AI do my child's work?</h3><p>No. Your child does the solving, reading and writing. AI helps the teacher prepare, and helps your child build their ideas.</p></div>
+<div><h3>Which subjects can you help with?</h3><p>Math, reading, writing, or all three. Homeschooled children are welcome.</p></div>
+<div><h3>Is it online or in person?</h3><p>Online, or in person depending on where you live. Tell us on the form which you'd like.</p></div>
 <div><h3>What do I have to fill in?</h3><p>Only an email or phone number. Grade, subject and anything else about your child are optional.</p></div>
-<div><h3>Which subjects?</h3><p>Math, reading, writing, or all three. Homeschooled children are welcome.</p></div>
-<div><h3>Online or in person?</h3><p>Online, or in person depending on where you live. Tell us on the form which you'd like.</p></div>
+<div><h3>What happens after I send the form?</h3><p>We reply within 24 hours to find a time. The first meeting is free.</p></div>
 </div>
 </div></section>
 
@@ -342,52 +370,38 @@ header .in{padding-block:10px}
 <svg class="big" viewBox="0 0 200 150" aria-hidden="true"><svg x="0" y="92" width="200" height="66" viewBox="0 0 120 40"><use href="#pd"/></svg><svg x="24" y="4" width="146" height="113" viewBox="0 0 124 96"><use href="#fg"/></svg></svg>
 </div></section>
 </main>
-<footer><div class="in"><span class="brand">Quri<span>os</span></span> Teacher-led tutoring with AI, grades 3 to 8</div></footer>
+<footer><div class="in"><span class="brand">Quri<span>os</span></span> Math, reading and writing tutoring with a teacher and AI, grades 3 to 8</div></footer>
 <script>
 {
-/* The pond game: hop size x number of hops = distance, shown on a number line. */
-const levels=[
- {say:'“Make a frog cross the pond!”',far:24,hop:6,opts:[3,4,5]},
- {say:'“Now make the frog jump farther!”',far:24,hop:8,opts:[2,3,4]},
- {say:'“Make it harder!”',far:30,hop:7.5,opts:[3,4,5]}];
-const $=i=>document.getElementById(i),frog=$('frog'),marks=$('marks'),res=$('res'),next=$('next');
-const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let n=0,L,busy=false;
-const pos=v=>10+80*v/(L.far+L.hop);
-const mark=(v,cls,flower)=>{
- const p=document.createElement('div');p.className='at pad '+cls;p.style.left=pos(v)+'%';
- p.innerHTML=(flower?'<svg viewBox="0 0 80 50" style="width:62%;margin:0 auto -14%;position:relative"><use href="#lt"/></svg>':'')+'<svg viewBox="0 0 120 40"><use href="#pd"/></svg>';
- const t=document.createElement('div');t.className='at num '+cls;t.style.left=pos(v)+'%';t.textContent=v;
- marks.append(p,t)};
+/* Sample lesson: one interest (a frog), one question each from math, reading and writing. */
+const steps=[
+ {sub:'Math',pass:'',q:'Fern the frog eats 6 flies a day. How many days will 24 flies last?',
+  opts:[['3 days','3 days uses 18 flies. There are still 6 left.'],['4 days','Yes. 24 ÷ 6 = 4.',1],['5 days','5 days needs 30 flies. Fern has only 24.']]},
+ {sub:'Reading',pass:'Rain had soaked every lily pad. Fern looked at the shiny green leaves, tucked in her legs and waited for the sun.',q:'Why did Fern wait?',
+  opts:[['She was hungry','The passage doesn\'t mention food. What had the rain done?'],['The pads were wet and slippery','Yes. "Soaked" and "shiny" are the clues.',1],['It was night time','She is waiting for the sun, but why? Look at the first sentence.']]},
+ {sub:'Writing',pass:'',q:'Which sentence helps a reader picture the jump?',
+  opts:[['Fern jumped','This says what happened. Which one shows how?'],['It was a very good jump','"Good" is an opinion. Which one shows what it looked like?'],['Fern shot off the pad like a spring','Yes. A strong verb and a comparison show the jump.',1]]}];
+const $=i=>document.getElementById(i),frog=$('frog'),marks=$('marks'),res=$('res'),next=$('next'),opts=$('opts');
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,at=[12,37,62,87];
 const track=e=>window.clarity&&clarity('event',e);
-const reset=()=>{
- marks.innerHTML='<div class="rule" style="left:10%;width:'+(pos(L.far)-10)+'%;--u:calc(100% / '+L.far+')"></div>';
- mark(0,'');mark(L.far,'',true);frog.style.left=pos(0)+'%'};
-const show=()=>{
- L=levels[n];$('say').textContent=L.say;
- $('sum').textContent='The flower is '+L.far+' steps away. Each hop is '+L.hop+' steps. How many hops?';
- $('opts').querySelectorAll('button').forEach((b,i)=>{b.textContent=L.opts[i];b.disabled=false;b.className=''});
- res.textContent='Pick a number and watch the frog.';next.className='';reset()};
-const hop=async(a,b)=>{
- frog.style.left=pos(b)+'%';if(calm)return;
- const o={duration:480,easing:'linear'},up=[];
- for(let i=0;i<=8;i++){const t=i/8;up.push({transform:'translateY('+(-340*t*(1-t))+'px) rotate('+(-16+32*t)*(t>0&&t<1?1:0)+'deg)'})}
- frog.firstElementChild.animate(up,o);
- await frog.animate([{left:pos(a)+'%'},{left:pos(b)+'%'}],o).finished};
-$('opts').addEventListener('click',async e=>{
- const b=e.target.closest('button');if(!b||busy)return;
- busy=true;track('game_play');reset();
- const box=$('pond').getBoundingClientRect();if(box.bottom>innerHeight)scrollBy({top:Math.min(box.bottom-innerHeight,$('say').getBoundingClientRect().top-12),behavior:calm?'auto':'smooth'});
- const k=+b.textContent,end=k*L.hop,all=[...$('opts').children];
- all.forEach(x=>x.disabled=true);res.textContent='Hop…';
- for(let i=1;i<=k;i++){await hop((i-1)*L.hop,i*L.hop);if(i*L.hop!==L.far)mark(i*L.hop,'new')}
- const sum=k+' hops of '+L.hop+' is '+end+'. ';
- if(end===L.far){b.className='hit';res.textContent=sum+'You made it!';track('game_win');
-  next.textContent=n<levels.length-1?'Change the game':'Play again';next.className='on'}
- else{res.textContent=sum+(end<L.far?(L.far-end)+' steps short.':(end-L.far)+' steps too far.')+' Try another number.';all.forEach(x=>x.disabled=false)}
- busy=false});
-next.addEventListener('click',()=>{n=(n+1)%levels.length;show();$('opts').firstElementChild.focus({preventScroll:true})});
-show();
+let n=0,busy=false;
+const draw=()=>{marks.innerHTML=at.map((x,i)=>'<div class="at pad" style="left:'+x+'%">'+(i===3?'<svg viewBox="0 0 80 50" style="width:62%;margin:0 auto -14%;position:relative"><use href="#lt"/></svg>':'')+'<svg viewBox="0 0 120 40"><use href="#pd"/></svg></div>'+(i?'<div class="at num" id="lab'+i+'" style="left:'+x+'%">'+steps[i-1].sub+'</div>':'')).join('')};
+const show=()=>{const s=steps[n];$('who').textContent='Question '+(n+1)+' of 3: '+s.sub;$('pass').textContent=s.pass;$('say').textContent=s.q;
+ opts.innerHTML='';s.opts.forEach(o=>{const b=document.createElement('button');b.type='button';b.textContent=o[0];opts.append(b)});
+ res.textContent='';next.className=''};
+const hop=async(a,b)=>{frog.style.left=b+'%';if(calm)return;const o={duration:620,easing:'linear'},up=[];
+ for(let i=0;i<=8;i++){const t=i/8;up.push({transform:'translateY('+(-360*t*(1-t))+'px) rotate('+(-16+32*t)*(t>0&&t<1?1:0)+'deg)'})}
+ frog.firstElementChild.animate(up,o);await frog.animate([{left:a+'%'},{left:b+'%'}],o).finished};
+opts.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||busy)return;
+ const all=[...opts.children],o=steps[n].opts[all.indexOf(b)];if(!n)track('game_play');
+ res.textContent=o[1];if(!o[2]){b.disabled=true;return}
+ busy=true;b.className='hit';all.forEach(x=>x.disabled=true);
+ const box=$('pond').getBoundingClientRect();if(box.bottom>innerHeight)scrollBy({top:Math.min(box.bottom-innerHeight,$('who').getBoundingClientRect().top-90),behavior:calm?'auto':'smooth'});
+ await hop(at[n],at[n+1]);$('lab'+(n+1)).className='at num done';
+ if(n===2){track('game_win');res.textContent=o[1]+' Fern made it across.'}
+ next.textContent=n===2?'Start again':'Next question';next.className='on';busy=false});
+next.addEventListener('click',()=>{if(n===2){n=0;frog.style.left=at[0]+'%';draw()}else n++;show();opts.firstElementChild.focus({preventScroll:true})});
+draw();show();
 }
 </script>
 </body>

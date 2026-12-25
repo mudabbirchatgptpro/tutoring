@@ -1,10 +1,12 @@
 # Qurios
 
-> Teacher-led tutoring with AI for grades 3 to 8. A child and a teacher build games, apps and projects together with AI, and the child learns the math, reading and writing it takes to make them work.
+> Teacher-led tutoring with AI in math, reading and writing for grades 3 to 8. A teacher works out what each child needs, then teaches it through things the child loves.
 
-How it works: Qurios first meets the parent to understand what the child needs, then meets the child. After that, teacher and child build with AI every session. The child picks something they care about, builds it side by side with the tutor, then plays it, tests it and makes it better.
+How it works: Qurios first meets the parent to understand what the child needs, then meets the child. The teacher finds the right starting point, teaches math, reading and writing through the child's interests, and gives practice on what is still hard. The child then uses the skill to make something real, such as a story, a game, an app or a project. The teacher leads every session, and AI supports the teacher and the child.
 
-What families get: sessions shaped around the child's needs and interests, progress reports that show what the child learned and what comes next, and practice building with AI.
+What families get: sessions planned around the child's needs and interests, progress reports that show what the child can do and what comes next, and practice using AI well.
+
+What it is not: a coding or game-making class. Making things is one way children use what they learn.
 
 Who runs it: a team of Harvard-graduate educators.
 
@@ -21,4 +23,4 @@ Who runs it: a team of Harvard-graduate educators.
 These are outside studies, not studies of Qurios.
 
 - [LAK 2024 study](https://arxiv.org/abs/2312.11274): Carnegie Mellon work in which students learned more when human tutors worked alongside AI software.
-- [Tutor CoPilot](https://arxiv.org/abs/2410.03017): A Stanford trial with over 1,000 students in which AI support helped human tutors raise student mastery.
+- [Tutor CoPilot](https://arxiv.org/abs/2410.03017): A Stanford trial with 1,800 students in which AI support helped human tutors raise student mastery.
