@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="color-scheme" content="light">
 <title>Qurios: Teacher-led tutoring with AI, Grades 3 to 8</title>
-<meta name="description" content="Teacher-led tutoring with AI for grades 3 to 8. Kids and the tutor build games and apps with AI, and learn along the way.">
+<meta name="description" content="Math, reading and writing tutoring for grades 3 to 8. A teacher plans each session around your child, with help from AI. The first meeting is free.">
 <link rel="canonical" href="https://qurios.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Qurios">
 <meta property="og:url" content="https://qurios.io/">
 <meta property="og:title" content="Qurios: Teacher-led tutoring with AI, Grades 3 to 8">
-<meta property="og:description" content="Kids build, play and learn alongside the tutor.">
+<meta property="og:description" content="Math, reading and writing tutoring for grades 3 to 8. A teacher plans each session around your child, with help from AI. The first meeting is free.">
 <meta property="og:image" content="https://qurios.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -19,88 +20,174 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg:#FBF7F1; --paper:#FFFFFF; --ink:#2B2724; --muted:#6A625B; --line:#EDE5DA;
-    --sage:#4E7A5D; --sage-soft:#E9F1EA; --coral:#DD7558; --coral-dark:#C9644A; --peach:#FCEEE4;
-  }
-  * { box-sizing:border-box; }
-  html { scroll-behavior:smooth; }
-  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 Inter, system-ui, sans-serif; -webkit-font-smoothing:antialiased; }
-  h1, h2, h3, .brand { font-family:Fraunces, Georgia, serif; font-weight:500; line-height:1.15; letter-spacing:-0.01em; }
-  a { color:var(--sage); }
-  .wrap { max-width:1000px; margin:0 auto; padding:0 24px; }
+:root{--ink:#12332d;--soft:#35524a;--deep:#0d4a42;--water:#187a6c;--mint:#d3f0e6;--sky:#c4ebe6;--coral:#f0694a;--coral-d:#c2412a;--sun:#ffd257;--pad:#5fb35a;--line:#cfe0da}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.brand,.say{font-family:Gabarito,Figtree,system-ui,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.4rem,5.2vw,3.6rem)}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);max-width:20ch}
+h3{font-size:1.4rem}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+svg{display:block}
+:focus-visible{outline:3px solid var(--coral-d);outline-offset:3px;border-radius:6px}
+.in{width:100%;max-width:1160px;margin:0 auto}
+header,.hero-top,.band{padding-inline:max(5vw,20px)}
+.band{padding-block:clamp(56px,8vw,104px)}
+header .in{display:flex;align-items:center;gap:28px;padding-block:14px}
+.brand{font-size:1.7rem;color:var(--deep);text-decoration:none;margin-right:auto}
+.brand span{color:var(--coral)}
+header a:not(.brand):not(.btn){text-decoration:none;font-weight:500;padding:10px 0}
+header a:not(.brand):not(.btn):hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--coral-d);color:#fff;font-weight:600;text-decoration:none;padding:15px 28px;border-radius:14px;transition:background .15s}
+.btn:hover{background:#a33420}
+header .btn{padding:10px 18px;font-size:1rem}
+.sun{background:var(--sun);color:var(--ink)}.sun:hover{background:#ffe08a}
 
-  /* Top bar */
-  .top { display:flex; align-items:center; justify-content:space-between; padding:22px 0; }
-  .brand { font-size:1.6rem; font-weight:600; color:var(--sage); text-decoration:none; }
-  .brand span { color:var(--coral); }
-  .top a.small { font-weight:600; font-size:.95rem; text-decoration:none; color:var(--ink); border:1px solid var(--line); background:var(--paper); padding:8px 16px; border-radius:999px; }
+.hero{background:linear-gradient(var(--sky),#eefaf0 78%);overflow:hidden}
+.hero-top .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(28px,3.4vw,44px) 0}
+.tag{font-size:1.3rem;font-weight:500;margin-top:14px;line-height:1.4}
+.lead{margin:12px 0 26px;max-width:54ch;color:#2c4f47}
+.note{font-size:.95rem;color:#2c4f47;margin-top:10px}
+.game{background:#fff;border-radius:22px;padding:24px;box-shadow:0 18px 40px -18px #0d4a4266;position:relative;z-index:3}
+.game .who{font-size:.95rem;color:var(--soft)}
+.say{font-size:1.5rem;margin:2px 0 14px}
+.sum{margin-bottom:14px}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.opts button,#next{font:700 1.35rem Gabarito,system-ui,sans-serif;color:var(--ink);background:var(--mint);border:0;border-radius:14px;min-height:56px;cursor:pointer}
+.opts button:hover:not(:disabled){background:var(--sun)}
+.opts button:disabled{cursor:default;opacity:.55}
+.opts button.hit{background:var(--sun);opacity:1}
+.res{min-height:3.2em;margin-top:14px;font-weight:500}
+#next{font-size:1.1rem;background:var(--deep);color:#fff;padding:0 20px;min-height:48px;width:100%;display:none}
+#next.on{display:block}
+.pond{position:relative;height:clamp(250px,24vw,330px);margin-top:-44px}
+.pond>.land{position:absolute;inset:0;width:100%;height:100%}
+.pond>.reed{position:absolute;bottom:88px;height:130px;width:auto}
+.at{position:absolute;transform:translateX(-50%)}
+.pad{bottom:74px;width:clamp(58px,8vw,104px)}
+.pad.new{animation:pop .25s ease-out}
+.num{bottom:32px;color:#fff;font:700 1.15rem Gabarito,system-ui,sans-serif}
+.rule{position:absolute;bottom:62px;height:10px;border-top:2px solid #ffffff99;background:repeating-linear-gradient(90deg,#ffffff99 0 2px,transparent 2px var(--u))}
+#frog{bottom:88px;width:clamp(64px,8.5vw,112px);z-index:2}
+#frog svg{width:100%;height:auto}
+@keyframes pop{from{transform:translateX(-50%) scale(.4)}}
 
-  /* Hero */
-  .hero { background:linear-gradient(135deg, var(--peach) 0%, #FBF3EA 45%, var(--sage-soft) 100%); border-radius:28px; padding:64px 56px; margin:4px 0 0; }
-  .pill { display:inline-block; background:var(--paper); color:var(--sage); font-weight:600; font-size:.88rem; padding:6px 14px; border-radius:999px; margin-bottom:20px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
-  .hero h1 { font-size:3.1rem; margin:0 0 14px; max-width:14ch; }
-  .hero .tag { font-size:1.35rem; margin:0 0 14px; color:var(--ink); }
-  .hero .lead { color:var(--muted); max-width:52ch; margin:0 0 30px; }
-  .btn { display:inline-block; background:var(--coral); color:#fff; text-decoration:none; font-weight:600; padding:15px 28px; border-radius:999px; box-shadow:0 6px 18px rgba(221,117,88,.28); transition:background .15s, transform .15s; }
-  .btn:hover { background:var(--coral-dark); transform:translateY(-1px); }
-  .btn-note { display:block; margin-top:12px; font-size:.88rem; color:var(--muted); }
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.trio article{display:flex;flex-direction:column}
+.screen{border-radius:22px;height:220px;overflow:hidden;margin-bottom:20px;background:var(--mint)}
+.screen svg{width:100%;height:100%}
+.trio p,.gain p,.steps p{color:var(--soft);margin-top:6px}
+.intro{margin-top:16px;max-width:60ch;font-size:1.1rem;color:var(--soft)}
+.dream{margin-top:48px;font:700 clamp(1.5rem,3.2vw,2.3rem)/1.25 Gabarito,system-ui,sans-serif;text-wrap:balance}
 
+.deep{background:var(--deep);color:#fff}
+.steps{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;position:relative}
+.steps .p{height:112px;position:relative;margin-bottom:18px}
+.steps .p svg{width:120px;position:absolute;bottom:0;left:0}
+.steps .p b{position:absolute;left:0;width:120px;bottom:40px;text-align:center;font:700 2.2rem/1.1 Gabarito,system-ui,sans-serif}
+.steps .p .arc{left:112px;bottom:30px;width:calc(100% - 100px);height:70px}
+.steps li:last-child .p .fr{width:92px;left:14px;bottom:34px}
+.steps p{color:#cfe9e2}
 
-  .hero-grid { display:grid; grid-template-columns:1.25fr 1fr; gap:40px; align-items:center; }
-  .loop { background:rgba(255,255,255,.75); border:1px solid var(--line); border-radius:22px; padding:22px; box-shadow:0 10px 30px rgba(60,40,20,.06); }
-  .loop .step { display:flex; align-items:center; gap:14px; background:var(--paper); border:1px solid var(--line); border-radius:14px; padding:14px 16px; margin:10px 0; font-weight:500; }
-  .loop .step:first-child { margin-top:0; } .loop .step:last-child { margin-bottom:0; }
-  .loop .dot { width:38px; height:38px; flex:0 0 38px; border-radius:12px; display:flex; align-items:center; justify-content:center; font-size:1.2rem; }
-  .loop .d1 { background:var(--peach); } .loop .d2 { background:var(--sage-soft); }
-  .loop small { display:block; color:var(--muted); font-weight:400; font-size:.86rem; }
+.gains{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.gain{margin-top:28px}
+.report{background:var(--sun);border-radius:26px;padding:clamp(20px,3.5vw,44px)}
+.sheet{background:#fff;border-radius:14px;padding:26px;box-shadow:0 14px 30px -16px #5a430066}
+.sheet header{padding:0 0 14px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.sheet dl{margin:0}.sheet dt{font-weight:600;margin-top:16px}.sheet dd{margin:2px 0 0;color:var(--soft)}
+.sheet small{font-size:.9rem;color:var(--soft)}
 
-  .why-note { text-align:center; color:var(--muted); margin:22px 0 0; font-size:.95rem; }
-  .card a { color:var(--sage); font-weight:500; }
-  footer { border-top:1px solid var(--line); margin-top:72px; }
-  /* Sections */
-  section { padding:72px 0 0; }
-  .eyebrow { color:var(--coral); font-weight:600; font-size:.85rem; letter-spacing:.08em; text-transform:uppercase; margin:0 0 8px; }
-  h2 { font-size:2.1rem; margin:0 0 28px; }
-  .grid3 { display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; }
-  .card { background:var(--paper); border:1px solid var(--line); border-radius:20px; padding:28px; box-shadow:0 2px 10px rgba(60,40,20,.04); }
-  .card h3 { font-size:1.2rem; margin:0 0 8px; }
-  .card p { margin:0; color:var(--muted); }
-  .num { display:inline-flex; align-items:center; justify-content:center; width:38px; height:38px; border-radius:50%; background:var(--sage-soft); color:var(--sage); font-weight:600; margin-bottom:16px; }
-  .icon { font-size:1.6rem; margin-bottom:12px; display:block; }
+.mint{background:var(--mint)}
+.study{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:8px 48px;padding:26px 0;border-top:2px solid #0d4a4233}
+.study:first-of-type{margin-top:36px}
+.study p{max-width:62ch}.study a{font-weight:600;white-space:nowrap}
+.team{margin-top:20px;padding-top:28px;border-top:2px solid #0d4a4233;font:700 clamp(1.4rem,2.6vw,1.9rem)/1.25 Gabarito,system-ui,sans-serif}
 
-  .build { display:grid; grid-template-columns:1.1fr 1fr; gap:40px; align-items:center; background:var(--paper); border:1px solid var(--line); border-radius:28px; padding:48px; }
-  .build p { color:var(--muted); margin:0 0 14px; }
-  .chips { display:flex; flex-wrap:wrap; gap:10px; }
-  .chip { background:var(--bg); border:1px solid var(--line); border-radius:999px; padding:10px 18px; font-weight:500; }
-  .chip.c1 { background:var(--peach); border-color:#F5DCCB; }
-  .chip.c2 { background:var(--sage-soft); border-color:#D6E5D9; }
+.cta{padding-bottom:0;overflow:hidden}
+.cta .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+.cta p{margin:14px 0 26px;color:#cfe9e2;font-size:1.1rem}
+.cta .txt{padding-bottom:clamp(56px,8vw,104px)}
+.cta .big{width:min(100%,380px);justify-self:end}
+footer{background:#08332d;color:#cfe9e2;padding:26px max(5vw,20px);font-size:.98rem}
+footer .brand{color:#fff;font-size:1.25rem;margin-right:10px}
 
-  .grades { text-align:center; }
-  .grades .big { font-family:Fraunces, Georgia, serif; font-size:2.4rem; margin:0; }
-  .grades .big span { color:var(--coral); }
+@media(max-width:820px){
+ header a.hide{display:none}
+ .hero-top .in,.trio,.gains,.cta .in{grid-template-columns:minmax(0,1fr)}
+ .trio{gap:36px}.screen{height:200px;margin-bottom:16px}
+ .steps{grid-template-columns:minmax(0,1fr);gap:22px}
+ .steps li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center}
+ .steps .p{height:84px;margin:0}.steps .p svg{width:96px}.steps .p b{width:96px;bottom:32px;font-size:1.8rem}
+ .steps .p .arc{display:none}.steps li:last-child .p .fr{width:70px;left:12px;bottom:26px}
+ .study{grid-template-columns:minmax(0,1fr)}
+ .cta .txt{padding-bottom:0}.cta .big{width:230px;justify-self:center}
+ .pond{height:240px;margin-top:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pad.new{animation:none}}
 
-  .cta { text-align:center; background:linear-gradient(135deg, var(--sage-soft), var(--peach)); border-radius:28px; padding:56px 32px; }
-  .cta h2 { margin-bottom:12px; }
-  .cta p { color:var(--muted); margin:0 0 28px; }
+header{position:sticky;top:0;background:#fff;z-index:10;border-bottom:1px solid var(--line)}
+html{scroll-padding-top:84px}
+header .in{padding-block:10px}
+.sheet header{position:static;border-bottom:2px solid var(--ink)}
+.hero{background:var(--sky);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:end}
+.hero .txt{padding-block:clamp(32px,5vw,72px)}
+.hero{padding-inline:max(5vw,20px)}
+.hero h1{max-width:13ch;font-size:clamp(2.3rem,4.8vw,3.6rem)}
+.hero .lead{font-size:1.2rem;line-height:1.45;margin:18px 0 26px;max-width:40ch;color:var(--ink)}
+.note{color:var(--ink);font-size:1rem}
+.pic{overflow:visible;width:100%;height:auto;align-self:end}
+.play{background:linear-gradient(#fff,#e3f5ea 80%);overflow:hidden}
+.play .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.play-top{padding:clamp(48px,6vw,84px) max(5vw,20px) 0}
+.pond{margin-top:-8px}
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+.roles div{background:#fff;border-radius:20px;padding:26px;color:var(--ink)}
+.roles div:nth-child(2){background:var(--sun)}
+.roles p{margin-top:8px}
+.team2{margin-top:36px;font:700 clamp(1.4rem,2.6vw,1.9rem)/1.25 Gabarito,system-ui,sans-serif}
+.band.roleband .intro{color:#d9efe9}
+.steps2{margin-top:36px}
+.light .steps p{color:var(--soft)}
+.light .steps .p b{color:var(--ink)}
+.light .steps .arc path{stroke:#187a6c}
+.qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(28px,5vw,72px);margin-top:36px}
+.qa p{color:var(--soft);margin-top:6px;max-width:56ch}
+.outside{margin-top:18px;color:var(--soft)}
+.cta.mint p{color:var(--ink)}
 
-
-  footer { padding:40px 0 48px; color:var(--muted); font-size:.9rem; }
-  footer .brand { font-size:1.15rem; }
-
-  @media (max-width: 760px) {
-    .hero { padding:44px 26px; border-radius:22px; }
-    .hero h1 { font-size:2.25rem; }
-    .hero .tag { font-size:1.15rem; }
-    .grid3 { grid-template-columns:1fr; }
-    .hero-grid { grid-template-columns:1fr; gap:32px; }
-    .build { grid-template-columns:1fr; padding:30px 24px; gap:24px; }
-    h2 { font-size:1.7rem; }
-    .grades .big { font-size:1.8rem; }
-    section { padding-top:56px; }
-  }
+.learn{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;counter-reset:s}
+.learn .v{border-radius:20px;overflow:hidden;margin-bottom:16px}
+.learn .v svg{width:100%;height:auto;display:block}
+.learn p{color:var(--soft);margin-top:6px}
+.game .pass{background:#f2fbf6;border-radius:12px;padding:12px 16px;margin:0 0 10px}
+.game .pass:empty{display:none}
+.game .say{font-size:1.3rem;line-height:1.25;margin:4px 0 14px}
+.game .opts{grid-template-columns:minmax(0,1fr);gap:8px}
+.game .opts button{font:600 1.05rem/1.3 Figtree,system-ui,sans-serif;text-align:left;padding:11px 18px;min-height:50px}
+.game .res{min-height:3em;margin:12px 0}
+.num.done{color:var(--sun)}
+.rep{margin:0;padding:0;list-style:none}
+.rep li{padding:14px 0;border-bottom:1px solid var(--line)}
+.rep li:last-child{border:0;padding-bottom:0}
+.rep b{display:block;font-weight:600}
+.rep span{color:var(--soft);display:block}
+.rep i{font-style:normal;display:inline-block;margin-top:6px;border-radius:8px;padding:2px 10px;font-size:.95rem;font-weight:500;background:var(--mint)}
+.rep .k2 i{background:#ffe9a8}.rep .k3 i{background:#fbd5e2}
+@media(max-width:1000px){.learn{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.learn{grid-template-columns:minmax(0,1fr);gap:28px}}
+@media(max-width:820px){
+ .hero .in,.play .in,.roles,.qa{grid-template-columns:minmax(0,1fr)}
+ .hero .in{gap:0}.hero .txt{padding-block:30px 22px}
+ .pic{width:min(100%,520px);justify-self:center}
+ .roles{gap:14px}.roles div{padding:20px 22px}
+ .qa{gap:26px}
+ header .btn{padding:11px 16px}
+}
 </style>
 <script>
   /* Analytics: Microsoft Clarity.
@@ -135,98 +222,187 @@
 </script>
 </head>
 <body>
-<div class="wrap">
-
-  <header class="top">
-    <a class="brand" href="#">Quri<span>os</span></a>
-    <a class="small" href="https://docs.google.com/forms/d/e/1FAIpQLSfi9NXaEl0xcJkUJMf3XsGBVOvfTf7HJId_p4HGYDXN9smL1A/viewform" target="_blank" rel="noopener" onclick="bookClick('top_bar')">Book a meeting</a>
-  </header>
-
-  <div class="hero">
-   <div class="hero-grid">
-   <div>
-    <span class="pill">Grades 3 to 8</span>
-    <h1>Teacher-led tutoring with AI</h1>
-    <p class="tag">Kids build, play and learn alongside the tutor.</p>
-    <p class="lead">Your child and the teacher build real things together with AI: games, apps and projects your child loves. Along the way, they learn the math, reading and writing it takes to make them work.</p>
-    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfi9NXaEl0xcJkUJMf3XsGBVOvfTf7HJId_p4HGYDXN9smL1A/viewform" target="_blank" rel="noopener" onclick="bookClick('hero')">Book a free first meeting</a>
-    <span class="btn-note">A short form, about 1 to 2 minutes</span>
-   </div>
-   <div class="loop" aria-hidden="true">
-     <div class="step"><span class="dot d1">🎨</span><div>Pick an idea<small>Something your child loves</small></div></div>
-     <div class="step"><span class="dot d2">🛠️</span><div>Build it with AI<small>Teacher and child, side by side</small></div></div>
-     <div class="step"><span class="dot d1">➗</span><div>Learn what it takes<small>Math, reading and writing</small></div></div>
-     <div class="step"><span class="dot d2">🎮</span><div>Play and improve<small>Test it, fix it, make it better</small></div></div>
-   </div>
-   </div>
-  </div>
-
-  <section>
-    <p class="eyebrow">How it works</p>
-    <h2>Three simple steps</h2>
-    <div class="grid3">
-      <div class="card"><span class="num">1</span><h3>We meet you</h3><p>We listen to understand what your child needs.</p></div>
-      <div class="card"><span class="num">2</span><h3>We meet your child</h3><p>We get to know your child and what they love.</p></div>
-      <div class="card"><span class="num">3</span><h3>We build together</h3><p>Teacher and child build with AI every session, and learn along the way.</p></div>
-    </div>
-  </section>
-
-  <section>
-    <div class="build">
-      <div>
-        <p class="eyebrow">What a session looks like</p>
-        <h2 style="margin-bottom:16px">Learning by building</h2>
-        <p>Your child picks something they care about. Side by side, they and the tutor build it with AI, then play it, test it and make it better.</p>
-        <p>Every step takes real thinking: the math behind the score, the words on the screen, the story that ties it together. That's where the learning happens.</p>
-      </div>
-      <div class="chips">
-        <span class="chip c1">🎮 Games</span>
-        <span class="chip c2">📱 Apps</span>
-        <span class="chip">📖 Stories</span>
-        <span class="chip c2">🧩 Puzzles</span>
-        <span class="chip c1">🔬 Projects</span>
-        <span class="chip">✨ Whatever they dream up</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="grades">
-    <p class="big">Grades 3 to 8 · <span>Making learning fun</span></p>
-  </section>
-
-  <section>
-    <p class="eyebrow">What you get</p>
-    <h2>What your child gains</h2>
-    <div class="grid3">
-      <div class="card"><span class="icon">🎯</span><h3>Learning built for them</h3><p>Every session is shaped around your child's needs and interests.</p></div>
-      <div class="card"><span class="icon">📈</span><h3>Clear progress reports</h3><p>You see what they learned and what comes next.</p></div>
-      <div class="card"><span class="icon">🤖</span><h3>AI skills for the next decade</h3><p>Your child learns to build with AI, a skill that will be essential in the years ahead.</p></div>
-    </div>
-  </section>
-
-
-
-  <section>
-    <p class="eyebrow">Why it works</p>
-    <h2>Backed by research</h2>
-    <div class="grid3">
-      <div class="card"><span class="icon">🧱</span><h3>Kids learn by building</h3><p>Children learn deeply when they build things they care about. The idea comes from MIT's Seymour Papert and Mitchel Resnick.</p></div>
-      <div class="card"><span class="icon">🤝</span><h3>Teacher and AI together</h3><p>At Carnegie Mellon, students learned more when human tutors worked alongside AI software. <a href="https://arxiv.org/abs/2312.11274">LAK 2024</a></p></div>
-      <div class="card"><span class="icon">🎓</span><h3>AI makes good tutors better</h3><p>In a Stanford trial with over 1,000 students, AI support helped human tutors raise student mastery. <a href="https://arxiv.org/abs/2410.03017">Tutor CoPilot</a></p></div>
-    </div>
-    <p class="why-note">Qurios is run by a team of Harvard-graduate educators.</p>
-  </section>
-
-  <section>
-    <div class="cta">
-      <h2>Book a free first meeting</h2>
-      <p>Tell us a little about your child. We'll reach out to find a time.</p>
-      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfi9NXaEl0xcJkUJMf3XsGBVOvfTf7HJId_p4HGYDXN9smL1A/viewform" target="_blank" rel="noopener" onclick="bookClick('bottom')">Book a free first meeting</a>
-    </div>
-  </section>
-
-  <footer><span class="brand">Quri<span style="color:var(--coral)">os</span></span> · Teacher-led tutoring with AI</footer>
-
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="fg" viewBox="0 0 124 96">
+<path d="M88 58l7 26" stroke="#c94a2e" stroke-width="9" stroke-linecap="round"/>
+<path d="M14 78C10 52 38 32 68 28c6-16 32-18 36-3 14 4 16 20 5 27-9 11-21 22-41 29-20 7-50 9-54-3z" fill="#f0694a"/>
+<path d="M64 82c20-6 36-18 45-30-9 4-19 3-28 8-10 5-18 14-17 22z" fill="#ffd9b8"/>
+<path d="M30 48c10-9 24-14 36-15" stroke="#ff9a7c" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M12 74c2-20 26-28 38-16 10 11-2 24-16 26H18c-5 0-6-5-6-10z" fill="#d9532f"/>
+<path d="M22 88h36" stroke="#d9532f" stroke-width="9" stroke-linecap="round"/>
+<path d="M76 62l6 25h9" stroke="#f0694a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="90" cy="20" r="13" fill="#f0694a"/><circle cx="92" cy="19" r="9" fill="#fff3c9"/><ellipse cx="94" cy="19" rx="4" ry="6" fill="#12332d"/><circle cx="95.500" cy="16.500" r="1.700" fill="#fff"/>
+<path d="M113 40c-7 6-18 7-27 3" stroke="#8f2c17" stroke-width="3" stroke-linecap="round" fill="none"/>
+</symbol>
+<symbol id="pd" viewBox="0 0 120 40"><ellipse cx="60" cy="25" rx="58" ry="14" fill="#0b3f38" opacity=".5"/><path d="M2 18C2 8 28 2 60 2s58 6 58 16-26 16-58 16c-14 0-26-1-36-4l34-11L8 26c-4-2-6-5-6-8z" fill="#5fb35a"/><path d="M10 15C18 8 38 5 60 5s40 3 49 9" stroke="#9bd888" stroke-width="3" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="lt" viewBox="0 0 80 50"><path d="M40 48C14 48 4 34 2 20c14 0 26 10 38 28C52 30 64 20 78 20c-2 14-12 28-38 28z" fill="#f7a8c4"/><path d="M40 48C24 38 18 20 24 6c10 6 16 20 16 42 0-22 6-36 16-42 6 14 0 32-16 42z" fill="#ffc9dc"/><path d="M40 48c-9-14-9-32 0-46 9 14 9 32 0 46z" fill="#ffe6ef"/></symbol>
+<symbol id="rd" viewBox="-4 0 100 130"><path d="M20 130C22 90 18 60 12 34M44 130c0-50 2-80 6-112M66 130c2-34 8-56 16-72" stroke="#2c7a4b" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M12 40l-3-24M50 24l2-22M82 60l5-18" stroke="#8a5a34" stroke-width="10" stroke-linecap="round"/><path d="M32 130C30 100 28 88 18 76M56 130c2-30 4-44 14-60" stroke="#5fb35a" stroke-width="6" fill="none" stroke-linecap="round"/></symbol></svg>
+<header><div class="in">
+<a class="brand" href="#">Quri<span>os</span></a>
+<a class="hide" href="#learn">How they learn</a><a class="hide" href="#teacher">Who teaches</a><a class="hide" href="#questions">Questions</a>
+<a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfi9NXaEl0xcJkUJMf3XsGBVOvfTf7HJId_p4HGYDXN9smL1A/viewform" target="_blank" rel="noopener" onclick="bookClick('top_bar')">Book a free meeting</a>
+</div></header>
+<main>
+<section class="hero"><div class="in">
+<div class="txt">
+<h1>Teacher-led tutoring with AI, shaped around your child</h1>
+<p class="lead">Math, reading and writing for grades 3 to 8. A teacher works out what your child needs, then teaches it through things your child loves.</p>
+<a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfi9NXaEl0xcJkUJMf3XsGBVOvfTf7HJId_p4HGYDXN9smL1A/viewform" target="_blank" rel="noopener" onclick="bookClick('hero')">Book a free first meeting</a>
+<p class="note">Opens a short Google form, 1 to 2 minutes. We reply within 24 hours.</p>
 </div>
+<svg class="pic" viewBox="0 0 560 440" role="img" aria-label="Drawing of a teacher and a child, seen from behind, looking at a screen with math, reading and writing work">
+<defs><linearGradient id="hw" x2="0" y2="1"><stop stop-color="#2a9a88"/><stop offset="1" stop-color="#0d4a42"/></linearGradient><clipPath id="sc"><rect x="42" y="22" width="476" height="258" rx="10"/></clipPath></defs>
+<rect x="28" y="8" width="504" height="286" rx="22" fill="#12332d"/>
+<g clip-path="url(#sc)"><path fill="#f2fbf6" d="M42 22h476v258H42z"/><path d="M42 206h476v80H42z" fill="url(#hw)"/>
+<g font-family="Gabarito,sans-serif" font-weight="700" fill="#12332d" text-anchor="middle">
+<rect x="56" y="36" width="142" height="116" rx="12" fill="#ffd257"/><text x="127" y="64" font-size="22">Math</text><text x="127" y="104" font-size="32">24 ÷ 6</text>
+<g fill="#12332d"><circle cx="82" cy="128" r="5"/><circle cx="94" cy="128" r="5"/><circle cx="106" cy="128" r="5"/><circle cx="82" cy="140" r="5"/><circle cx="94" cy="140" r="5"/><circle cx="106" cy="140" r="5"/><g opacity=".35"><circle cx="124" cy="128" r="5"/><circle cx="136" cy="128" r="5"/><circle cx="148" cy="128" r="5"/><circle cx="124" cy="140" r="5"/><circle cx="136" cy="140" r="5"/><circle cx="148" cy="140" r="5"/></g></g>
+<rect x="209" y="36" width="142" height="116" rx="12" fill="#f7a8c4"/><text x="280" y="64" font-size="22">Reading</text>
+<path d="M280 86c-14-8-32-9-48-5v54c16-4 34-3 48 5 14-8 32-9 48-5V81c-16-4-34-3-48 5z" fill="#fff"/><path d="M280 86v54" stroke="#e8bccb" stroke-width="3"/><path d="M241 96c10-2 20-1 30 2M241 108c10-2 20-1 30 2M241 120c8-1 14-1 20 1" stroke="#8aa39c" stroke-width="3.500" stroke-linecap="round" fill="none"/><svg x="286" y="92" width="38" height="30" viewBox="0 0 124 96"><use href="#fg"/></svg>
+<rect x="362" y="36" width="142" height="116" rx="12" fill="#bfe8da"/><text x="433" y="64" font-size="22">Writing</text>
+<rect x="384" y="76" width="98" height="66" rx="5" fill="#fff"/><path d="M394 92h76M394 106h70M394 120h40" stroke="#8aa39c" stroke-width="4" stroke-linecap="round"/><path d="M441 128l31-31 9 9-31 31-12 3z" fill="#f0694a"/><path d="M441 128l9 9-12 3z" fill="#ffd9b8"/>
+</g>
+<svg x="243" y="205" width="78" height="26" viewBox="0 0 120 40"><use href="#pd"/></svg><svg x="246" y="158" width="72" height="56" viewBox="0 0 124 96"><use href="#fg"/></svg></g>
+<path d="M-2000 408h4560v33H-2000z" fill="#0d4a42"/>
+<path d="M250 294h60v20h-60z" fill="#0b2a25"/>
+<!-- teacher, from behind, looking at the screen -->
+<path d="M96 440c0-88 30-126 92-126s92 38 92 126z" fill="#187a6c"/><path d="M168 292h40v36c-10 12-30 12-40 0z" fill="#a8694a"/>
+<path d="M136 252c0-46 22-70 52-70s52 24 52 70c0 40-20 62-52 62s-52-22-52-62z" fill="#3a241c"/><circle cx="188" cy="176" r="24" fill="#3a241c"/><path d="M168 194c12 7 28 7 40 0" stroke="#f0694a" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M152 232c4-20 14-32 28-36" stroke="#5c3b2e" stroke-width="5" fill="none" stroke-linecap="round"/>
+<!-- child, pointing at the frog -->
+<path d="M424 398C452 360 440 300 398 236" fill="none" stroke="#ffd257" stroke-width="34" stroke-linecap="round"/><path d="M404 246L384 212" stroke="#c98a63" stroke-width="20" stroke-linecap="round"/><path d="M384 212l-9-20" stroke="#c98a63" stroke-width="9" stroke-linecap="round"/>
+<path d="M288 440c0-66 24-92 74-92s78 26 78 92z" fill="#ffd257"/><path d="M345 330h34v26c-8 9-26 9-34 0z" fill="#c98a63"/>
+<circle cx="318" cy="308" r="9" fill="#c98a63"/><circle cx="406" cy="308" r="9" fill="#c98a63"/>
+<path d="M318 304c-4-42 14-60 44-60s48 18 44 60c-3 26-18 38-44 38s-41-12-44-38z" fill="#1f1613"/><path d="M336 268c6-9 14-13 24-14" stroke="#44322b" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>
+</div></section>
+
+<section class="band" id="learn"><div class="in">
+<h2>How your child learns with us</h2>
+<p class="intro">Every child starts somewhere different, so the teacher plans each session around yours.</p>
+<ol class="learn">
+<li><div class="v"><svg viewBox="0 0 270 170" aria-hidden="true"><path fill="#bfe8da" d="M0 0h270v170H0z"/><g font-family="Figtree,sans-serif" font-weight="600" font-size="16" fill="#12332d"><text x="28" y="40">Multiplying</text><text x="28" y="86">Finding the main idea</text><text x="28" y="132">Fractions</text></g><g fill="#fff"><rect x="28" y="48" width="214" height="12" rx="6"/><rect x="28" y="94" width="214" height="12" rx="6"/><rect x="28" y="140" width="214" height="12" rx="6"/></g><rect x="28" y="48" width="180" height="12" rx="6" fill="#187a6c"/><rect x="28" y="94" width="132" height="12" rx="6" fill="#187a6c"/><rect x="28" y="140" width="52" height="12" rx="6" fill="#f0694a"/></svg></div><h3>We find the right starting point</h3><p>The teacher looks at what your child can do, where they get stuck and what they love.</p></li>
+<li><div class="v"><svg viewBox="0 0 270 170" aria-hidden="true"><path fill="#ffd257" d="M0 0h270v170H0z"/><path d="M28 96V26h142v70" fill="#ffe59b" stroke="#fff" stroke-width="7" stroke-linejoin="round"/><path d="M52 30v62M76 30v62M100 30v62M124 30v62M148 30v62M32 48h134M32 70h134" stroke="#fff" stroke-width="2" opacity=".8"/><g transform="translate(58 78)"><circle r="17" fill="#fff" stroke="#12332d" stroke-width="3"/><path d="M0-8l8 6-3 9h-10l-3-9z" fill="#12332d"/><path d="M0-8v-8M8-2l8-3M5 7l5 7M-5 7l-5 7M-8-2l-8-3" stroke="#12332d" stroke-width="2.500"/></g><g transform="translate(99 56)"><circle r="17" fill="#fff" stroke="#12332d" stroke-width="3"/><path d="M0-8l8 6-3 9h-10l-3-9z" fill="#12332d"/><path d="M0-8v-8M8-2l8-3M5 7l5 7M-5 7l-5 7M-8-2l-8-3" stroke="#12332d" stroke-width="2.500"/></g><g transform="translate(140 78)"><circle r="17" fill="#fff" stroke="#12332d" stroke-width="3"/><path d="M0-8l8 6-3 9h-10l-3-9z" fill="#12332d"/><path d="M0-8v-8M8-2l8-3M5 7l5 7M-5 7l-5 7M-8-2l-8-3" stroke="#12332d" stroke-width="2.500"/></g><g transform="translate(214 80)"><circle r="17" fill="#fff" stroke="#12332d" stroke-width="3"/><path d="M0-8l8 6-3 9h-10l-3-9z" fill="#12332d"/><path d="M0-8v-8M8-2l8-3M5 7l5 7M-5 7l-5 7M-8-2l-8-3" stroke="#12332d" stroke-width="2.500"/></g><text x="135" y="144" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="700" font-size="25" fill="#12332d">3 goals in 4 shots = ¾</text></svg></div><h3>We teach it through what they love</h3><p>Math, reading and writing lessons use the things your child already cares about.</p></li>
+<li><div class="v"><svg viewBox="0 0 270 170" aria-hidden="true"><path fill="#f7a8c4" d="M0 0h270v170H0z"/><g font-family="Gabarito,sans-serif" font-weight="700" fill="#12332d"><g transform="rotate(-7 80 90)"><rect x="28" y="40" width="92" height="104" rx="12" fill="#fff"/><text x="74" y="86" text-anchor="middle" font-size="25">½ of 8</text><path d="M60 114l10 10 20-22" fill="none" stroke="#187a6c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="rotate(5 190 86)"><rect x="140" y="28" width="104" height="118" rx="12" fill="#fff"/><text x="192" y="78" text-anchor="middle" font-size="28">¾ of 8</text><rect x="162" y="98" width="60" height="28" rx="6" fill="none" stroke="#f0694a" stroke-width="4" stroke-dasharray="5 6"/></g></g></svg></div><h3>They practice what's still hard</h3><p>Practice is made for your child's own gaps, so the time goes where it helps.</p></li>
+<li><div class="v"><svg viewBox="0 0 270 170" aria-hidden="true"><path fill="#0d4a42" d="M0 0h270v170H0z"/><rect x="24" y="24" width="134" height="92" rx="10" fill="#f2fbf6"/><path d="M24 84h134v22a10 10 0 0 1-10 10H34a10 10 0 0 1-10-10z" fill="#2a9a88"/><svg x="58" y="42" width="64" height="50" viewBox="0 0 124 96"><use href="#fg"/></svg><path d="M12 122h158l-10 14H22z" fill="#7fd3c3"/><g transform="rotate(6 212 92)"><rect x="176" y="34" width="72" height="106" rx="6" fill="#fff"/><text x="212" y="60" text-anchor="middle" font-family="Gabarito,sans-serif" font-weight="700" font-size="17" fill="#12332d">My story</text><path d="M188 76h48M188 90h48M188 104h40M188 118h26" stroke="#8aa39c" stroke-width="4" stroke-linecap="round"/></g></svg></div><h3>They put it to use</h3><p>Your child makes something real with the skill: a story, a game, an app or a project.</p></li>
+</ol>
+</div></section>
+
+<section class="play mint" id="play"><div class="play-top"><div class="in">
+<div><h2>One interest can teach three subjects</h2>
+<p class="intro">Say your child loves frogs. The teacher can use them to teach division, careful reading and writing with detail. Answer one question from each subject to get Fern across the pond.</p></div>
+<div class="game" role="group" aria-label="Sample questions in math, reading and writing">
+<p class="who" id="who">Question 1 of 3: Math</p>
+<p class="pass" id="pass"></p>
+<p class="say" id="say">Fern the frog eats 6 flies a day. How many days will 24 flies last?</p>
+<div class="opts" id="opts"></div>
+<p class="res" id="res" aria-live="polite"></p>
+<button type="button" id="next">Next question</button>
+</div>
+</div></div>
+<div class="pond" id="pond" aria-hidden="true">
+<svg class="land" viewBox="0 0 1200 340" preserveAspectRatio="none"><path d="M0 190C160 90 330 100 520 170S900 80 1200 150v190H0z" fill="#b5dfc9"/><path d="M0 215c220-70 420-20 640-10s380-60 560-20v155H0z" fill="#7fc29a"/><defs><linearGradient id="w" x2="0" y2="1"><stop stop-color="#2a9a88"/><stop offset="1" stop-color="#0d4a42"/></linearGradient></defs><path d="M0 218c300-12 800-12 1200 0v122H0z" fill="url(#w)"/><path d="M80 246h170M520 238h240M930 250h190M300 262h90" stroke="#7fd3c3" stroke-width="3" opacity=".5"/></svg>
+<svg class="reed" style="left:-6px" viewBox="0 0 90 130"><use href="#rd"/></svg><svg class="reed" style="right:-10px" viewBox="0 0 90 130"><use href="#rd"/></svg>
+<div id="marks"></div>
+<div class="at" id="frog" style="left:12%"><svg viewBox="0 0 124 96"><use href="#fg"/></svg></div>
+</div>
+
+</section>
+
+<section class="band deep roleband" id="teacher"><div class="in">
+<h2>A teacher leads, and AI helps</h2>
+<p class="intro">The teacher makes the decisions. AI gives the teacher and your child better tools.</p>
+<div class="roles">
+<div><h3>Your child does the thinking</h3><p>They solve, read, write, build things and fix what doesn't work.</p></div>
+<div><h3>The teacher leads</h3><p>They get to know your child, decide what to work on, and teach side by side with them.</p></div>
+<div><h3>AI supports</h3><p>It helps make practice that fits, and helps turn your child's ideas into something real.</p></div>
+</div>
+<p class="team2">Qurios is run by a team of Harvard-graduate educators.</p>
+</div></section>
+
+<section class="band"><div class="in gains">
+<div>
+<h2>You see what your child learned</h2>
+<p class="intro">Progress reports show what your child can do now and what comes next.</p>
+<div class="gain"><h3>They learn to use AI well, too</h3><p>Your child practices asking clearly, checking the answer and fixing what's wrong. They will need those skills in the years ahead.</p></div>
+</div>
+<div class="report"><div class="sheet">
+<header><h3>Progress report</h3><small>Example</small></header>
+<ul class="rep">
+<li><b>Math</b><span>Dividing by one-digit numbers</span><i>Does it alone</i></li>
+<li class="k2"><b>Reading</b><span>Finding clues in a passage</span><i>With a little help</i></li>
+<li class="k3"><b>Writing</b><span>Adding detail to a story</span><i>Working on it next</i></li>
+<li><b>Made this week</b><span>A frog quiz, with questions they wrote themselves</span></li>
+</ul>
+</div></div>
+</div></section>
+
+<section class="band mint light" id="start"><div class="in">
+<h2>You meet us before we meet your child</h2>
+<ol class="steps">
+<li><div class="p"><svg viewBox="0 0 120 40"><use href="#pd"/></svg><b>1</b><svg class="arc" viewBox="0 0 200 70" preserveAspectRatio="none"><path d="M6 66C50 4 150 4 194 66" fill="none" stroke="#7fd3c3" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></div><div><h3>We meet you</h3><p>A free first meeting. We listen to understand what your child needs.</p></div></li>
+<li><div class="p"><svg viewBox="0 0 120 40"><use href="#pd"/></svg><b>2</b><svg class="arc" viewBox="0 0 200 70" preserveAspectRatio="none"><path d="M6 66C50 4 150 4 194 66" fill="none" stroke="#7fd3c3" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></div><div><h3>We meet your child</h3><p>We get to know your child and what they love.</p></div></li>
+<li><div class="p"><svg viewBox="0 0 120 40"><use href="#pd"/></svg><svg class="fr" viewBox="0 0 124 96"><use href="#fg"/></svg></div><div><h3>Your child starts learning</h3><p>Regular sessions begin, planned around what your child needs and loves.</p></div></li>
+</ol>
+</div></section>
+
+<section class="band" id="questions"><div class="in">
+<h2>Questions parents ask</h2>
+<div class="qa">
+<div><h3>Is this a coding or game-making class?</h3><p>No. It is tutoring in math, reading and writing. Making a game, a story or an app is one way your child uses what they learn.</p></div>
+<div><h3>Does AI do my child's work?</h3><p>No. Your child does the solving, reading and writing. AI helps the teacher prepare, and helps your child build their ideas.</p></div>
+<div><h3>Which subjects can you help with?</h3><p>Math, reading, writing, or all three. Homeschooled children are welcome.</p></div>
+<div><h3>Is it online or in person?</h3><p>Online, or in person depending on where you live. Tell us on the form which you'd like.</p></div>
+<div><h3>What do I have to fill in?</h3><p>Only an email or phone number. Grade, subject and anything else about your child are optional.</p></div>
+<div><h3>What happens after I send the form?</h3><p>We reply within 24 hours to find a time. The first meeting is free.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="research" style="padding-top:0"><div class="in">
+<h2>What the research says</h2>
+<div class="study"><h3>Tutoring helps on average</h3><p>Across 265 randomized trials, tutoring improved learning. Results vary by child and by program. <a href="https://edworkingpapers.com/sites/default/files/Tutoring%20Meta-Analysis%20Oct%202024_unblinded.pdf">Read the 2024 review</a></p></div>
+<div class="study"><h3>A person plus software beats software alone</h3><p>In a Carnegie Mellon project at three middle schools, students did better with human tutors and math software than with the software alone. <a href="https://arxiv.org/abs/2312.11274">Read the study</a></p></div>
+<div class="study"><h3>AI can help tutors teach</h3><p>In a Stanford trial with 1,800 students, those whose tutors had AI support were 4 percentage points more likely to master a topic. <a href="https://arxiv.org/abs/2410.03017">Read the study</a></p></div>
+<div class="study"><h3>Children learn by making things</h3><p>The idea comes from MIT's Seymour Papert and Mitchel Resnick, and it shapes how we teach.</p></div>
+<p class="outside">These are outside studies. They did not test Qurios.</p>
+</div></section>
+
+<section class="band mint cta"><div class="in">
+<div class="txt"><h2>Book a free first meeting</h2><p>Tell us how to reach you. We reply within 24 hours to find a time.</p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfi9NXaEl0xcJkUJMf3XsGBVOvfTf7HJId_p4HGYDXN9smL1A/viewform" target="_blank" rel="noopener" onclick="bookClick('bottom')">Book a free first meeting</a></div>
+<svg class="big" viewBox="0 0 200 150" aria-hidden="true"><svg x="0" y="92" width="200" height="66" viewBox="0 0 120 40"><use href="#pd"/></svg><svg x="24" y="4" width="146" height="113" viewBox="0 0 124 96"><use href="#fg"/></svg></svg>
+</div></section>
+</main>
+<footer><div class="in"><span class="brand">Quri<span>os</span></span> Math, reading and writing tutoring with a teacher and AI, grades 3 to 8</div></footer>
+<script>
+{
+/* Sample lesson: one interest (a frog), one question each from math, reading and writing. */
+const steps=[
+ {sub:'Math',pass:'',q:'Fern the frog eats 6 flies a day. How many days will 24 flies last?',
+  opts:[['3 days','3 days uses 18 flies. There are still 6 left.'],['4 days','Yes. 24 ÷ 6 = 4.',1],['5 days','5 days needs 30 flies. Fern has only 24.']]},
+ {sub:'Reading',pass:'Rain had soaked every lily pad. Fern looked at the shiny green leaves, tucked in her legs and waited for the sun.',q:'Why did Fern wait?',
+  opts:[['She was hungry','The passage doesn\'t mention food. What had the rain done?'],['The pads were wet and slippery','Yes. "Soaked" and "shiny" are the clues.',1],['It was night time','She is waiting for the sun, but why? Look at the first sentence.']]},
+ {sub:'Writing',pass:'',q:'Which sentence helps a reader picture the jump?',
+  opts:[['Fern jumped','This says what happened. Which one shows how?'],['It was a very good jump','"Good" is an opinion. Which one shows what it looked like?'],['Fern shot off the pad like a spring','Yes. A strong verb and a comparison show the jump.',1]]}];
+const $=i=>document.getElementById(i),frog=$('frog'),marks=$('marks'),res=$('res'),next=$('next'),opts=$('opts');
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,at=[12,37,62,87];
+const track=e=>window.clarity&&clarity('event',e);
+let n=0,busy=false;
+const draw=()=>{marks.innerHTML=at.map((x,i)=>'<div class="at pad" style="left:'+x+'%">'+(i===3?'<svg viewBox="0 0 80 50" style="width:62%;margin:0 auto -14%;position:relative"><use href="#lt"/></svg>':'')+'<svg viewBox="0 0 120 40"><use href="#pd"/></svg></div>'+(i?'<div class="at num" id="lab'+i+'" style="left:'+x+'%">'+steps[i-1].sub+'</div>':'')).join('')};
+const show=()=>{const s=steps[n];$('who').textContent='Question '+(n+1)+' of 3: '+s.sub;$('pass').textContent=s.pass;$('say').textContent=s.q;
+ opts.innerHTML='';s.opts.forEach(o=>{const b=document.createElement('button');b.type='button';b.textContent=o[0];opts.append(b)});
+ res.textContent='';next.className=''};
+const hop=async(a,b)=>{frog.style.left=b+'%';if(calm)return;const o={duration:620,easing:'linear'},up=[];
+ for(let i=0;i<=8;i++){const t=i/8;up.push({transform:'translateY('+(-360*t*(1-t))+'px) rotate('+(-16+32*t)*(t>0&&t<1?1:0)+'deg)'})}
+ frog.firstElementChild.animate(up,o);await frog.animate([{left:a+'%'},{left:b+'%'}],o).finished};
+opts.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||busy)return;
+ const all=[...opts.children],o=steps[n].opts[all.indexOf(b)];if(!n)track('game_play');
+ res.textContent=o[1];if(!o[2]){b.disabled=true;return}
+ busy=true;b.className='hit';all.forEach(x=>x.disabled=true);
+ const box=$('pond').getBoundingClientRect();if(box.bottom>innerHeight)scrollBy({top:Math.min(box.bottom-innerHeight,$('who').getBoundingClientRect().top-90),behavior:calm?'auto':'smooth'});
+ await hop(at[n],at[n+1]);$('lab'+(n+1)).className='at num done';
+ if(n===2){track('game_win');res.textContent=o[1]+' Fern made it across.'}
+ next.textContent=n===2?'Start again':'Next question';next.className='on';busy=false});
+next.addEventListener('click',()=>{if(n===2){n=0;frog.style.left=at[0]+'%';draw()}else n++;show();opts.firstElementChild.focus({preventScroll:true})});
+draw();show();
+}
+</script>
 </body>
 </html>
